@@ -37,8 +37,10 @@ This will make the API Guard routes available only in `api` subdomain.
 As we already have Devise installed we can use the authentication strategy provided by Devise for API Guard too. We just need to define an instance method in the resource model (E.g. `User`) as below for API Guard authentication to work.
 
 ```ruby
-def authenticate(password)
-  valid_password?(password)
+class User < ApplicationRecord
+  def authenticate(password)
+    valid_password?(password)
+  end
 end
 ```
 
