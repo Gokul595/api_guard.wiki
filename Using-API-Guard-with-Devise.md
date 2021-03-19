@@ -44,4 +44,4 @@ class User < ApplicationRecord
 end
 ```
 
-For this, we no need to add a column named `password_digest` in the resource model as we should already have column for storing the encrypted password using Devise.
+For this, we don't need to add a column named `password_digest` in the resource model as we should already have column for storing the encrypted password using Devise.
